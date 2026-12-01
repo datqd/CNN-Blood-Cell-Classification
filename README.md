@@ -18,7 +18,7 @@ Model performance was evaluated using test accuracy, precision, recall, and F1-s
 The dataset was obtained from Kaggle:
 
 - **Dataset:** [Blood Cells Image Dataset](https://www.kaggle.com/datasets/unclesamulus/blood-cells-image-dataset/data)
-- **Contributor:** unclesamulus
+- **Contributor:** UncleSamulus
 - **Data Type:** Microscopic blood cell images (JPG)
 - **Number of Classes:** 8
 
